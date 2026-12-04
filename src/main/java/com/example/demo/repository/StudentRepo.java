@@ -11,4 +11,6 @@ public interface StudentRepo extends JpaRepository<Student, Long> {
 
 
     List<Student> findAll();
+
+    List<Student> id(Long id);
 }
